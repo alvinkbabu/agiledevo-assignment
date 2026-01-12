@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Aduputty Church</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .top-nav {
+            background-color: rgba(51, 51, 51, 0.9);
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .logo {
+            background-color: rgba(128, 128, 128, 0.5);
+            padding: 0.5rem 1rem;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1.2rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .nav-menu a.active {
+            color: #ffd700;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .account-btn {
+            background-color: rgba(128, 128, 128, 0.5);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .search-btn {
+            background-color: rgba(128, 128, 128, 0.5);
+            color: white;
+            padding: 0.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url('https://images.pexels.com/photos/3978594/pexels-photo-3978594.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            padding: 4rem 2rem;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            color: white;
+            padding-bottom: 10%;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            font-weight: normal;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .more-btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .mobile-menu {
+            display: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                width: 100%;
+                position: absolute;
+                top: 60px;  /* Adjusted top position */
+                left: 0;
+                background-color: rgba(51, 51, 51, 0.9);
+                padding: 1rem;
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+
+            .mobile-menu {
+                display: block;
+                color: white;
+                font-size: 1.5rem;
+                cursor: pointer;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+        }
+
+        .content {
+            background-color: black;
+            color: white;
+            padding: 80px 2rem;
+            width: 100%;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-left">
+            <div class="nav-menu">
+                <a href="index.php">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="admin.php">Admin</a>
+                <a href="login.php">Register</a>
+                <a href="contact.html">Contact</a>
+                
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="mobile-menu">☰</div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>About Aduputty Church</h1>
+            <p>Welcome to the history and legacy of Aduputty Church. Learn about our church’s journey and the great events that shape our community.</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <p><strong>About Our Church:</strong><br /><br />
+        St. George Church, Aduputty is one of the famous churches in the Kunnamkulam diocese. Located on the eastern side of Kunnamkulam town, on top of Aduputty hills, near the Kunnamkulam town, it has a rich history of faith. The town of Kunnamkulam is known for its Orthodox Syrian Community, with several churches in the area.</p><br /><br />
+<br />
+        <p><strong>Famous 'Perunnal':</strong><br /><br />
+      The "Adupputty Perunnal" is very famous and all the people who have migrated to remote places for their livelihood will be back to join the two-day function in the church.People from the neighboring countryside and surrounding churches congregate in memory of a Christian Bishop who lived in 4 th century.
+
+Adupputty Church Feast is a grand occasion spread over two days (October 27nd and 28) and marked by music and festivities and a colorful procession in which more than 50 caparisoned elephants participate. It is very famous for the colorful processions with Elephants ,band sets , Chenda Melam , Shinkari Melam... and of course the fireworks.The "Kodiyum Kurisum" and the "Nercha Oonu" is also the inevitable part and worth participating.
+
+Lot of believers and non believers and also tourists from across mainland and abroad come and visit the church during the occasion. It occurs on October 27nd and October 28 of every year.We also celebrate the perunnal as our church as April 22 and 23 of every year.
+
+You may get down at Trichur or Guruvayur Railway Station or Nedumbasseri International Airport to reach kunnamkulam [approximately 100 km from Cochin]. From the railway station/airport you should reach Kunnamkulam and then Adupputty.
+    </main>
+
+    <script>
+        // Add debugging
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', function() {
+                console.log('Hamburger menu clicked'); // Debugging log
+                navMenu.classList.toggle('active');
+                console.log('Active class toggled: ', navMenu.classList.contains('active'));
+            });
+        } else {
+            console.log('Mobile menu button not found'); // Debugging log
+        }
+    </script>
+</body>
+</html>
